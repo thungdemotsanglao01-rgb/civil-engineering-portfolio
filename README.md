@@ -1,0 +1,1 @@
+Final-year Civil Engineering student skilled in AutoCAD and Revit. I document my workflow of converting 2D CAD floor plans into accurate 3D BIM models here. Focused on drawing interpretation, structural layout, and sustainable materials. Open to BIM and CAD drafting roles.
